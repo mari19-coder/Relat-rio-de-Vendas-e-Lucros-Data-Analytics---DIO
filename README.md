@@ -1,5 +1,8 @@
 # 📊 Relatório de Análise de Vendas | Power BI
 ![](https://github.com/mari19-coder/Relat-rio-de-Vendas-e-Lucros-Data-Analytics---DIO/blob/main/desafioprojeto1.png)
+
+![](https://github.com/mari19-coder/Relat-rio-de-Vendas-e-Lucros-Data-Analytics---DIO/blob/main/desafioprojeto2.png)
+
 Este projeto apresenta uma análise exploratória de dados de vendas utilizando Power BI, com o objetivo de identificar padrões, tendências e oportunidades de negócio a partir de diferentes dimensões, como:
 
 Segmento de clientes
@@ -25,3 +28,5 @@ A análise evidencia oportunidades claras de crescimento, especialmente ao focar
 Produtos mais lucrativos
 Segmentos mais relevantes
 Períodos de maior demanda
+
+Projeto da Professora Juliana - DIO
